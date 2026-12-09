@@ -1,0 +1,17 @@
+data
+dataset
+logs
+imgs
+out
+dask-worker-space
+pretrained_model.ckpt
+finetuned_model.ckpt
+*.ckpt
+lightning_logs
+tcpml.*
+scheduler_file.json
+lt*
+.vscode
+mpl
+gp_*
+gt_*

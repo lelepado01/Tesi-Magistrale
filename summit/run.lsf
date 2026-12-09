@@ -1,0 +1,3 @@
+#!/bin/bash
+NUM_NODES=1
+bsub -q batch -W 20 -nnodes $NUM_NODES -P cli900 -J tcpml $1 $2 $NUM_NODES

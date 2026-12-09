@@ -1,0 +1,1 @@
+squeue -l -u gabrielepadovani

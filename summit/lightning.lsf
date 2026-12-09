@@ -1,0 +1,8 @@
+#!/bin/bash
+
+export 'PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:256'
+export 'OMP_NUM_THREADS=1'
+export 'MPLCONFIGDIR=/gpfs/alpine/cli147/proj-shared/projects/team_ITUS/gabrielepadovani/HackatonMachineLearning/mpl'
+
+jsrun -g6 -a6 -c6 -r1 python $1 --num_nodes $2
+
